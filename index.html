@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musicly – मुफ़्त म्यूज़िक ऐप | Free Music App for Android</title>
+<meta name="description" content="Musicly एक मुफ़्त Android म्यूज़िक ऐप है: अपने गाने अपलोड करो, बोल (lyrics) गाने के साथ चलते देखो, ऑफ़लाइन सुनो, दोस्तों को फ़ॉलो करो। Free music streaming app with synced lyrics, offline downloads and 8 Indian languages.">
+<meta name="keywords" content="Musicly, music app, free music app, Android music player, synced lyrics, Hindi music app, Bhojpuri songs, offline music, म्यूज़िक ऐप">
+<link rel="canonical" href="https://naitikv058-ship-it.github.io/musicly-app/">
+<link rel="icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Musicly – मुफ़्त म्यूज़िक ऐप">
+<meta property="og:description" content="अपने गाने अपलोड करो, बोल साथ-साथ देखो, ऑफ़लाइन सुनो। Android के लिए मुफ़्त।">
+<meta property="og:image" content="https://naitikv058-ship-it.github.io/musicly-app/icon-192.png">
+<meta name="theme-color" content="#0E1210">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Musicly","operatingSystem":"ANDROID","applicationCategory":"MusicApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Free music app with synced lyrics, offline downloads and uploads.","downloadUrl":"https://avrrzdokyppflwmliyxc.supabase.co/storage/v1/object/public/apk/musicly.apk"}
+</script>
+<style>
+:root{--bg:#0E1210;--surface:#171C19;--surface2:#212823;--fg:#EEF3EE;--muted:#98A49B;--green:#2FD16B;--red:#ff5252}
+@media (prefers-color-scheme: light){:root{--bg:#F4F7F4;--surface:#FFFFFF;--surface2:#E7EEE8;--fg:#14201A;--muted:#5C6B61;--green:#14A24B}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--fg)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:36px 0 56px}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:0 0 16px;letter-spacing:-.02em}
+h1 span{color:var(--green)}
+.lead{color:var(--muted);font-size:1.1rem;margin:0 0 26px;max-width:34em}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#04170b;font-weight:700;padding:14px 26px;border-radius:999px;text-decoration:none;font-size:1.05rem;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--fg);border:1.5px solid var(--surface2);margin-left:10px}
+.meta{color:var(--muted);font-size:.88rem;margin-top:14px}
+.phone{background:var(--surface);border-radius:34px;padding:18px;border:1px solid var(--surface2);box-shadow:0 30px 60px rgba(0,0,0,.25);max-width:320px;margin:0 auto}
+.phone .cover{aspect-ratio:1;border-radius:20px;background:linear-gradient(135deg,#2a9d8f,#264b8a);display:grid;place-items:center;font-size:64px}
+.phone h3{margin:14px 0 2px;font-size:1.1rem}
+.phone p{margin:0;color:var(--muted);font-size:.9rem}
+.lyr{margin-top:14px;font-size:.95rem}
+.lyr div{padding:3px 0;color:var(--muted);opacity:.55}
+.lyr .now{color:var(--red);font-weight:800;font-size:1.15rem;opacity:1}
+.lyr .next{color:var(--fg);opacity:1}
+section{padding:44px 0}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--surface2);border-radius:18px;padding:22px}
+.card .ic{font-size:1.7rem}
+.card h3{margin:10px 0 6px;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+ol.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--surface2);border-radius:16px;padding:16px 18px 16px 62px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--green);color:#04170b;font-weight:800;display:grid;place-items:center}
+details{background:var(--surface);border:1px solid var(--surface2);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin:10px 0 0}
+.cta{text-align:center;background:var(--surface);border:1px solid var(--surface2);border-radius:26px;padding:44px 20px}
+footer{padding:30px 0 50px;color:var(--muted);font-size:.9rem;text-align:center}
+footer a{margin:0 8px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:10px}.btn.ghost{margin:12px 0 0}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#"><img src="icon-192.png" alt="Musicly logo" width="36" height="36">Musicly</a>
+    <nav><a href="#features">फ़ीचर</a><a href="#install">इंस्टॉल</a><a href="#faq">सवाल</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+
+  <main>
+  <div class="hero">
+    <div>
+      <h1>आपका अपना <span>म्यूज़िक ऐप</span>, बिल्कुल मुफ़्त</h1>
+      <p class="lead">Musicly में अपने गाने अपलोड करो, बोल (lyrics) गाने के साथ-साथ चलते देखो, ऑफ़लाइन सुनो और दोस्तों को फ़ॉलो करो। Android के लिए, हिंदी समेत 8 भाषाओं में।</p>
+      <a class="btn" id="dl" href="https://avrrzdokyppflwmliyxc.supabase.co/storage/v1/object/public/apk/musicly.apk" rel="noopener">⬇ APK डाउनलोड करें</a>
+      <a class="btn ghost" href="#install">कैसे इंस्टॉल करें</a>
+      <div class="meta" id="ver">Android 7.0+ · मुफ़्त · कोई विज्ञापन नहीं</div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="cover">🎵</div>
+      <h3>आपका पसंदीदा गाना</h3>
+      <p>कलाकार • @आपकी_आईडी</p>
+      <div class="lyr">
+        <div>पिछली लाइन धुँधली…</div>
+        <div class="now">अभी गाई जा रही लाइन लाल</div>
+        <div class="next">आगे की लाइन साफ़ सफ़ेद</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="features">
+    <h2>क्या-क्या मिलता है</h2>
+    <p class="sub">एक असली म्यूज़िक ऐप जैसा सब कुछ, आपके अपने गानों के साथ।</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🎤</div><h3>गाने के साथ चलते बोल</h3><p>जो लाइन गाई जा रही है वह लाल, बड़ी और मोटी दिखती है। गाई जा चुकी लाइनें धुँधली हो जाती हैं।</p></div>
+      <div class="card"><div class="ic">⬆</div><h3>अपने गाने अपलोड करो</h3><p>अपना गाना, कवर फ़ोटो और बोल डालो। भाषा और मूड ऐप खुद पहचान लेता है।</p></div>
+      <div class="card"><div class="ic">📥</div><h3>ऑफ़लाइन सुनो</h3><p>गाने डाउनलोड करो और बिना इंटरनेट के सुनो। बैकग्राउंड और लॉक-स्क्रीन पर भी चलता है।</p></div>
+      <div class="card"><div class="ic">👥</div><h3>फ़ॉलो करो</h3><p>पसंदीदा कलाकारों और दोस्तों को फ़ॉलो करो। उनका नया गाना आते ही ऐप में सूचना मिलती है।</p></div>
+      <div class="card"><div class="ic">🔎</div><h3>समझदार खोज</h3><p>गलत स्पेलिंग लिखने पर भी गाना, कलाकार या बोल से ढूँढ़ देता है। "sad song" जैसा लिखकर भी खोज सकते हो।</p></div>
+      <div class="card"><div class="ic">🌐</div><h3>8 भाषाएँ</h3><p>हिंदी, English, मराठी, ગુજરાતી, ਪੰਜਾਬੀ, বাংলা, தமிழ், తెలుగు।</p></div>
+      <div class="card"><div class="ic">😴</div><h3>स्लीप टाइमर</h3><p>तय मिनट बाद या "इस गाने के बाद" संगीत अपने-आप बंद। बचा हुआ समय भी दिखता है।</p></div>
+      <div class="card"><div class="ic">🌗</div><h3>डार्क और लाइट थीम</h3><p>रात में काली, दिन में हल्की थीम। अपनी पसंद से बदलो।</p></div>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>इंस्टॉल कैसे करें</h2>
+    <p class="sub">यह ऐप सीधे डाउनलोड होता है, इसलिए फ़ोन एक बार अनुमति माँगेगा। यह सामान्य है।</p>
+    <ol class="steps">
+      <li><b>ऊपर वाले बटन</b> से <b>APK डाउनलोड</b> करें।</li>
+      <li>डाउनलोड हुई फ़ाइल <b>musicly.apk</b> पर दबाएँ।</li>
+      <li>अगर फ़ोन पूछे कि "इस स्रोत से इंस्टॉल की अनुमति दें?", तो <b>अनुमति दें</b> पर दबाएँ।</li>
+      <li><b>इंस्टॉल</b> दबाएँ और फिर <b>खोलें</b>। ईमेल से अकाउंट बनाओ और गाने सुनो।</li>
+    </ol>
+    <p style="text-align:center;margin-top:26px"><a class="btn" href="https://avrrzdokyppflwmliyxc.supabase.co/storage/v1/object/public/apk/musicly.apk" rel="noopener">⬇ APK डाउनलोड करें</a></p>
+  </section>
+
+  <section id="faq">
+    <h2>अक्सर पूछे जाने वाले सवाल</h2>
+    <p class="sub">&nbsp;</p>
+    <details><summary>क्या Musicly मुफ़्त है?</summary><p>हाँ, पूरी तरह मुफ़्त है और इसमें कोई विज्ञापन नहीं है।</p></details>
+    <details><summary>क्या यह सुरक्षित है?</summary><p>ऐप सीधे डाउनलोड होता है, इसलिए Android एक चेतावनी दिखाता है। ऐप आपके गाने, प्रोफ़ाइल और सुनने की गिनती ही सहेजता है। विवरण <a href="privacy.html">Privacy Policy</a> में है।</p></details>
+    <details><summary>बोल (lyrics) हर गाने के आते हैं?</summary><p>नहीं। बोल अपने-आप एक सार्वजनिक डेटाबेस से ढूँढे जाते हैं। कई क्षेत्रीय गानों के बोल वहाँ नहीं मिलते। ऐसे में अपलोड करने वाला खुद बोल जोड़ सकता है।</p></details>
+    <details><summary>कोई गलत गाना या कॉपीराइट वाला गाना दिखे तो?</summary><p>गाने के ⋮ मेनू में <b>रिपोर्ट करें</b> दबाएँ। 3 अलग लोगों की रिपोर्ट आने पर गाना अपने-आप सबके लिए छिप जाता है।</p></details>
+    <details><summary>अपडेट कैसे मिलेगा?</summary><p>नया वर्ज़न आने पर ऐप खोलते ही "New version available" दिखता है। "Update now" दबाकर नया APK ले सकते हो।</p></details>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h2>अभी सुनना शुरू करें</h2>
+      <p class="sub" style="margin-bottom:22px">अपना अकाउंट बनाओ, गाने सुनो और अपने गाने सबको सुनाओ।</p>
+      <a class="btn" href="https://avrrzdokyppflwmliyxc.supabase.co/storage/v1/object/public/apk/musicly.apk" rel="noopener">⬇ Musicly डाउनलोड करें</a>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <div><a href="privacy.html">Privacy Policy</a> · <a href="#features">फ़ीचर</a> · <a href="#install">इंस्टॉल</a></div>
+    <p>© 2026 Musicly. सभी गाने उनके अपलोड करने वालों के हैं।</p>
+  </footer>
+</div>
+<script>
+(function(){
+  fetch('https://avrrzdokyppflwmliyxc.supabase.co/storage/v1/object/public/apk/version.json')
+    .then(function(r){return r.ok?r.json():null})
+    .then(function(j){
+      if(j&&j.version){document.getElementById('ver').textContent='वर्ज़न '+j.version+' · Android 7.0+ · मुफ़्त · कोई विज्ञापन नहीं';}
+    }).catch(function(){});
+})();
+</script>
+</body>
+</html>
